@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.log
+ml_model/X_distill.npy
+ml_model/y_distill.npy
+ml_model/sensor_dataset.csv
+ml_model/model.pkl
